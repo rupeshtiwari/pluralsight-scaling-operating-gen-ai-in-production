@@ -1,6 +1,7 @@
 # Scaling & Operating Gen AI in Production
 
 [![Watch on Pluralsight](https://img.shields.io/badge/Watch%20on-Pluralsight-EC008C)](COURSE_URL)
+
 Learn how to take a GenAI feature from a working prototype to a service that
 survives real traffic: intelligent multi-model routing, resilience under
 provider failure, production observability, safe prompt/model change, and
